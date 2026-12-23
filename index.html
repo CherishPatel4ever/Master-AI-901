@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-901 (Azure AI Fundamentals) Exam Prep Hub — EN | हिन्दी | ગુજરાતી</title>
+  <meta name="description" content="Complete beginner-friendly preparation website for Microsoft Exam AI-901 (Azure AI Fundamentals) with syllabus, interactive tutorials, visual screenshots, video course, and practice MCQs in English, Hindi, and Gujarati." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================ NAVBAR ============================ -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-icon">AI</div>
+        <div>
+          <span>AI-901 Prep Hub</span>
+          <span class="brand-sub" data-i18n="brandSub">Azure AI Fundamentals</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#overview" data-i18n="navOverview">Overview</a>
+        <a href="#syllabus" data-i18n="navSyllabus">Syllabus</a>
+        <a href="#tutorials" data-i18n="navTutorials">Tutorials</a>
+        <a href="#video" data-i18n="navVideo">Video</a>
+        <a href="#quiz" data-i18n="navQuiz">Practice Exam</a>
+        <a href="#cheatsheet" data-i18n="navCheat">Cheat Sheet</a>
+      </nav>
+
+      <div class="nav-controls">
+        <span class="progress-pill" id="overallProgressPill" title="Study progress">0%</span>
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn" data-lang="gu">ગુજરાતી</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+        <button type="button" class="icon-btn mobile-toggle" id="mobileMenuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================ HERO ============================ -->
+    <section class="hero" id="overview">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="exam-badge">
+              <span class="dot"></span>
+              <span data-i18n="heroBadge">Microsoft Certified • Exam AI-901</span>
+            </div>
+            <h1>
+              <span data-i18n="heroTitle1">Master</span>
+              <span class="gradient-text" data-i18n="heroTitleHighlight">Azure AI Fundamentals</span>
+              <span data-i18n="heroTitle2">on Your First Attempt</span>
+            </h1>
+            <div class="hero-note">
+              <span>ℹ️</span>
+              <span data-i18n="heroClarification">Official code is AI-901 (commonly searched as AZ-901). Updated for Microsoft Foundry.</span>
+            </div>
+            <p class="hero-desc" data-i18n="heroDesc">
+              Beginner-friendly guide with complete syllabus, step-by-step tutorials, interactive portal screenshots, embedded YouTube deep-dive course, and 48 exam-style practice questions — available in English, Hindi &amp; Gujarati.
+            </p>
+            <div class="hero-actions">
+              <a href="#tutorials" class="btn btn-primary" data-i18n="ctaStart">Start Tutorials →</a>
+              <a href="#quiz" class="btn btn-secondary" data-i18n="ctaQuiz">Take Practice Exam</a>
+              <a href="#video" class="btn btn-ghost" data-i18n="ctaVideo">▶ Watch Video Course</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-card">
+                <div class="stat-value">700</div>
+                <div class="stat-label" data-i18n="statPass">Passing Score / 1000</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">45m</div>
+                <div class="stat-label" data-i18n="statTime">Exam Time (65m seat)</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">8</div>
+                <div class="stat-label" data-i18n="statModules">Visual Tutorial Modules</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">48</div>
+                <div class="stat-label" data-i18n="statQuestions">Practice Questions</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-img-card">
+              <img src="assets/hero-ai.jpg" alt="Microsoft Azure AI Fundamentals visual overview" loading="eager" />
+              <div class="hero-img-caption">
+                <span data-i18n="heroCaption">AI Concepts + Microsoft Foundry + Responsible AI</span>
+                <span class="chip chip-emerald" data-i18n="heroLangChip">3 Languages</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Resource Links -->
+        <div class="resources-strip">
+          <a class="resource-card" href="https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/" target="_blank" rel="noopener noreferrer">
+            <div class="resource-icon">📜</div>
+            <div class="resource-title" data-i18n="res1Title">Official Exam AI-901 Page</div>
+            <div class="resource-sub" data-i18n="res1Sub">Exam syllabus, study guide, scheduling &amp; certification details on Microsoft Learn.</div>
+            <div class="resource-link" data-i18n="resOpen">Open Microsoft Learn ↗</div>
+          </a>
+          <a class="resource-card" href="https://learn.microsoft.com/en-us/training/paths/ai-concepts/" target="_blank" rel="noopener noreferrer">
+            <div class="resource-icon">🧠</div>
+            <div class="resource-title" data-i18n="res2Title">Learning Path 1: AI Concepts</div>
+            <div class="resource-sub" data-i18n="res2Sub">Foundational AI, ML, GenAI, Vision, NLP, Speech &amp; Responsible AI concepts.</div>
+            <div class="resource-link" data-i18n="resOpen">Open Microsoft Learn ↗</div>
+          </a>
+          <a class="resource-card" href="https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/" target="_blank" rel="noopener noreferrer">
+            <div class="resource-icon">🤖</div>
+            <div class="resource-title" data-i18n="res3Title">Learning Path 2: AI Apps &amp; Agents</div>
+            <div class="resource-sub" data-i18n="res3Sub">Hands-on Microsoft Foundry, agents, speech, vision &amp; Content Understanding.</div>
+            <div class="resource-link" data-i18n="resOpen">Open Microsoft Learn ↗</div>
+          </a>
+          <a class="resource-card yt" href="https://www.youtube.com/watch?v=rCx4SCd4N-s" target="_blank" rel="noopener noreferrer">
+            <div class="resource-icon">▶</div>
+            <div class="resource-title" data-i18n="res4Title">Full YouTube Video Course</div>
+            <div class="resource-sub" data-i18n="res4Sub">In-depth AI-901 certification walkthrough video (also embedded below).</div>
+            <div class="resource-link" data-i18n="resWatch">Watch on YouTube ↗</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SYLLABUS ============================ -->
+    <section class="section section-alt" id="syllabus">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="sylEyebrow">Exam Blueprint</div>
+          <h2 data-i18n="sylTitle">Official AI-901 Syllabus &amp; Weightage</h2>
+          <p data-i18n="sylDesc">Track every objective measured on the exam. Check off items as you study — your progress is automatically saved in your browser.</p>
+        </div>
+
+        <div class="weight-bar-card">
+          <div class="weight-bar-labels">
+            <span style="color: var(--azure);" data-i18n="dom1Short">Domain 1: AI Concepts &amp; Capabilities (40–45%)</span>
+            <span style="color: var(--indigo);" data-i18n="dom2Short">Domain 2: Microsoft Foundry Solutions (55–60%)</span>
+          </div>
+          <div class="weight-track">
+            <div class="weight-seg-1">40–45%</div>
+            <div class="weight-seg-2">55–60%</div>
+          </div>
+          <div class="exam-meta-grid">
+            <div class="exam-meta-item">
+              <strong data-i18n="metaFormatLbl">Exam Format</strong>
+              <span data-i18n="metaFormatVal">40–60 questions (MCQ, Multi-Select, Yes/No, Drag/Drop, Code)</span>
+            </div>
+            <div class="exam-meta-item">
+              <strong data-i18n="metaPrereqLbl">Prerequisites</strong>
+              <span data-i18n="metaPrereqVal">Basic Azure concepts, REST APIs &amp; beginner Python syntax reading</span>
+            </div>
+            <div class="exam-meta-item">
+              <strong data-i18n="metaTipLbl">Biggest Shift vs AI-900</strong>
+              <span data-i18n="metaTipVal">55–60% focuses on practical Microsoft Foundry, Agents, Speech &amp; Content Understanding</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="domains-grid" id="syllabusContainer">
+          <!-- Rendered dynamically in EN/HI/GU -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ TUTORIALS ============================ -->
+    <section class="section" id="tutorials">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="tutEyebrow">Step-by-Step Learning</div>
+          <h2 data-i18n="tutTitle">Syllabus-Wise Visual Tutorials &amp; Code Lab</h2>
+          <p data-i18n="tutDesc">Every syllabus topic explained simply with real-world analogies, interactive portal screenshots, Python SDK examples, and exam traps to avoid.</p>
+        </div>
+
+        <div class="tutorials-layout">
+          <aside class="tutorial-sidebar" id="tutorialSidebar">
+            <!-- Module navigation tabs rendered dynamically -->
+          </aside>
+
+          <article class="tutorial-content" id="tutorialContent">
+            <!-- Active tutorial module rendered dynamically -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ VIDEO COURSE ============================ -->
+    <section class="section section-alt" id="video">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="vidEyebrow">Deep-Dive Video Lesson</div>
+          <h2 data-i18n="vidTitle">Watch Full AI-901 Certification Course</h2>
+          <p data-i18n="vidDesc">Learn directly inside the site using the full video guide. Keep the syllabus checklist open beside it to take focused notes.</p>
+        </div>
+
+        <div class="video-layout">
+          <div class="video-frame-card">
+            <div class="video-aspect">
+              <iframe
+                id="ytIframe"
+                src="https://www.youtube.com/embed/rCx4SCd4N-s?rel=0"
+                title="Microsoft Azure AI Fundamentals (AI-901) Certification Course"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="video-bar">
+              <span><strong>📺</strong> <span data-i18n="vidSource">YouTube Course ID: rCx4SCd4N-s</span></span>
+              <a class="btn btn-secondary btn-sm" href="https://www.youtube.com/watch?v=rCx4SCd4N-s" target="_blank" rel="noopener noreferrer" data-i18n="vidOpenYt">Open on YouTube ↗</a>
+            </div>
+            <div class="video-note" data-i18n="vidOfflineNote">
+              💡 Tip: If you open this HTML file directly offline or see "Video unavailable / Error 153", connect to the internet or click "Open on YouTube ↗" (some browsers restrict YouTube embeds on local file:// URLs).
+            </div>
+          </div>
+
+          <div class="video-chapters-card">
+            <h3 data-i18n="vidNotesTitle">Key Topics Covered in the Video</h3>
+            <div class="chapter-list" id="videoChaptersList">
+              <!-- Rendered dynamically in EN/HI/GU -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ PRACTICE QUIZ ============================ -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="quizEyebrow">Final Exam Preparation</div>
+          <h2 data-i18n="quizTitle">Interactive Practice Exam (48 Syllabus Questions)</h2>
+          <p data-i18n="quizDesc">Includes all core question formats tested in AI-901 — Single MCQ, Multi-Select, Yes/No Matrix, Code Completion, and Matching — modeled closely on the official syllabus &amp; your attached sample PDF.</p>
+        </div>
+
+        <!-- Quiz Configuration -->
+        <div class="quiz-config-card" id="quizConfig">
+          <div class="quiz-controls-grid">
+            <div class="control-group">
+              <label for="quizMode" data-i18n="lblMode">Mode</label>
+              <select id="quizMode">
+                <option value="practice" data-i18n="modePractice">Practice (Instant Explanations)</option>
+                <option value="exam" data-i18n="modeExam">Exam Simulator (45 min Timer)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="quizDomain" data-i18n="lblDomain">Syllabus Domain</label>
+              <select id="quizDomain">
+                <option value="all" data-i18n="optAllDomains">All Domains</option>
+                <option value="1" data-i18n="optDom1">Domain 1: AI Concepts</option>
+                <option value="2" data-i18n="optDom2">Domain 2: Microsoft Foundry</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="quizType" data-i18n="lblType">Question Format</label>
+              <select id="quizType">
+                <option value="all" data-i18n="optAllTypes">All Formats</option>
+                <option value="single" data-i18n="optSingle">Single MCQ</option>
+                <option value="multi" data-i18n="optMulti">Multi-Select (Choose 2)</option>
+                <option value="matrix" data-i18n="optMatrix">Yes / No Matrix (Hotspot)</option>
+                <option value="code" data-i18n="optCode">Code Completion</option>
+                <option value="match" data-i18n="optMatch">Matching / Drag-Drop</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="quizCount" data-i18n="lblCount">Questions</label>
+              <select id="quizCount">
+                <option value="10">10</option>
+                <option value="20">20</option>
+                <option value="30">30</option>
+                <option value="all" selected data-i18n="optAllQ">All Matching (up to 48)</option>
+              </select>
+            </div>
+          </div>
+          <div class="quiz-start-row">
+            <div style="font-size: 0.86rem; color: var(--text-secondary);">
+              <span id="availableQCount">48</span> <span data-i18n="lblAvailable">questions match your filter</span>
+              • <span data-i18n="lblBestScore">Best Score:</span> <strong id="bestScoreDisplay">—</strong>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-ghost btn-sm" id="reviewWrongBtn" data-i18n="btnReviewMissed" disabled>Review Missed (0)</button>
+              <button type="button" class="btn btn-primary" id="startQuizBtn" data-i18n="btnStartQuiz">Start Quiz →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quiz Workspace -->
+        <div class="quiz-workspace hidden" id="quizWorkspace">
+          <div class="question-card" id="questionCard"></div>
+          <aside class="quiz-nav-panel">
+            <h4 data-i18n="qNavTitle">Question Navigator</h4>
+            <div class="q-grid" id="qNavGrid"></div>
+            <div class="quiz-legend">
+              <span><i style="background:var(--azure);"></i> <span data-i18n="legAns">Answered</span></span>
+              <span><i style="background:var(--emerald);"></i> <span data-i18n="legOk">Correct</span></span>
+              <span><i style="background:var(--rose);"></i> <span data-i18n="legNo">Wrong</span></span>
+              <span><i style="background:var(--amber);"></i> <span data-i18n="legFlag">Flagged</span></span>
+            </div>
+            <button type="button" class="btn btn-success" style="width:100%; margin-bottom:8px;" id="submitExamBtn" data-i18n="btnSubmitQuiz">Finish &amp; Score</button>
+            <button type="button" class="btn btn-ghost btn-sm" style="width:100%;" id="exitQuizBtn" data-i18n="btnExitQuiz">← Change Settings</button>
+          </aside>
+        </div>
+
+        <!-- Result Card -->
+        <div class="result-card hidden" id="quizResult"></div>
+      </div>
+    </section>
+
+    <!-- ============================ CHEAT SHEET ============================ -->
+    <section class="section section-alt" id="cheatsheet">
+      <div class="container">
+        <div class="section-header" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; max-width:none;">
+          <div style="max-width:720px;">
+            <div class="section-eyebrow" data-i18n="cheatEyebrow">Quick Revision</div>
+            <h2 data-i18n="cheatTitle">Last-Minute Exam Cheat Sheet</h2>
+            <p data-i18n="cheatDesc">Review these high-yield exam rules 15 minutes before entering the exam hall.</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm no-print" onclick="window.print()" data-i18n="btnPrintCheat">🖨️ Print / Save PDF</button>
+        </div>
+
+        <div class="cheat-grid" id="cheatGrid">
+          <!-- Rendered dynamically in EN/HI/GU -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>AI-901 Prep Hub</strong> — <span data-i18n="footerDisclaimer">Independent beginner study companion built using official Microsoft Learn references. Not affiliated with Microsoft Corporation.</span>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/" target="_blank" rel="noopener noreferrer">Microsoft AI-901</a>
+        <a href="https://learn.microsoft.com/en-us/training/paths/ai-concepts/" target="_blank" rel="noopener noreferrer">AI Concepts</a>
+        <a href="https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/" target="_blank" rel="noopener noreferrer">AI Apps &amp; Agents</a>
+        <a href="https://www.youtube.com/watch?v=rCx4SCd4N-s" target="_blank" rel="noopener noreferrer">YouTube Course</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data-i18n.js"></script>
+  <script src="data-tutorials.js"></script>
+  <script src="data-questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
